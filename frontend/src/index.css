@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+/* thin dark scrollbars to match the IDE-like surfaces */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2E3344 #1B1E2A;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-track {
+  background: #1B1E2A;
+}
+*::-webkit-scrollbar-thumb {
+  background: #2E3344;
+  border-radius: 4px;
+}
+
+/* ---- split-flap timer signature element ---- */
+@keyframes flap-in {
+  0% {
+    transform: translateY(-35%) scaleY(0.6);
+    opacity: 0.35;
+  }
+  100% {
+    transform: translateY(0) scaleY(1);
+    opacity: 1;
+  }
+}
+
+.flap-digit {
+  display: inline-block;
+  animation: flap-in 180ms ease-out;
+  transform-origin: top center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flap-digit {
+    animation: none;
+  }
+}
