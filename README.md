@@ -1,6 +1,6 @@
 # AI Coding Interview Platform
 
-A timed, AI-run coding interview: the backend generates a question, the
+ timed, AI-run coding interview: the backend generates a question, the
 candidate writes code in a live editor, an AI interviewer gives hints and
 chats on request, a server-authoritative timer counts down over WebSockets,
 and a leaderboard updates in real time as people submit.
